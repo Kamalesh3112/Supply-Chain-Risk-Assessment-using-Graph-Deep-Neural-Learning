@@ -8,7 +8,7 @@ This systematic approach is part of my academic-research work at **Amrita Vishwa
 
 **Overview**
 
-This repository contains code, configuration examples, and documentation for building and evaluating an ensemble of GNN models to assess risk across supply chains. The system focuses on:
+This repository contains code written in Colab environment using Python, configuration examples, and documentation for building and evaluating an ensemble of GNN models to assess risk across supply chains. The system focuses on:
 
 - Supplier risk prediction using node and edge features
 - Modeling propagation of disruptions through graph cascades
